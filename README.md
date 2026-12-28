@@ -9,13 +9,13 @@ Master's student in Informatics at TU Munich and working student in web developm
  
 ## Projects
  
-**[DocApply](https://github.com/ls1intum/doc-apply)** · Bachelor's thesis
+**[DocApply](https://github.com/ls1intum/doc-apply)** · Bachelor's thesis\
 Open-source application portal for doctoral positions at TUM. I built job alerts by subject area and a profile section with reusable personal data and documents. ([My pull requests](https://github.com/ls1intum/doc-apply/pulls?q=is%3Apr+author%3ACelineLahnor) · [Abstract](https://aet.cit.tum.de/theses/enhancing-notifications-and-profile-management-in-tums-doctoral-application-portal/))
  
-**[Artemis Exam Check](https://github.com/ls1intum/ArtemisExamChecker)** · Seminar project, in progress
+**[Artemis Exam Check](https://github.com/ls1intum/ArtemisExamChecker)** · Seminar project, in progress\
 iPad app for on-site exams at TUM. I'm building a step-by-step workflow for exam supervisors in SwiftUI, as part of a team of three.
  
-**[Artemis](https://github.com/ls1intum/Artemis)** · Practical course "Interactive Learning", in progress
+**[Artemis](https://github.com/ls1intum/Artemis)** · Practical course "Interactive Learning", in progress\
 Open-source learning platform. I test pull requests, write review comments and create issues.
 
  
