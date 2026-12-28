@@ -5,6 +5,7 @@ Master's student in Informatics at TU Munich and working student in web developm
 - 🔭 I'm currently working on a digital exam workflow for the Artemis Exam Check iPad app
 - 💬 Ask me about Angular and TypeScript
 - ⚡ Fun fact: I love volleyball and recently started learning chess
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/celine-lahnor-198271459)
  
 ## Projects
  
