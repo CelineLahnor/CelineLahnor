@@ -15,8 +15,8 @@ Open-source application portal for doctoral positions at TUM. I built job alerts
 **[Artemis Exam Check](https://github.com/ls1intum/ArtemisExamChecker)** · Seminar project, in progress
 iPad app for on-site exams at TUM. I'm building a step-by-step workflow for exam supervisors in SwiftUI, as part of a team of three.
  
-**[Artemis](https://github.com/ls1intum/Artemis)** · Testing
-Open-source learning platform. I test pull requests and write review comments.
+**[Artemis](https://github.com/ls1intum/Artemis)** · Practical course "Interactive Learning", in progress
+Open-source learning platform. I test pull requests, write review comments and create issues.
 
  
 ## Tech
